@@ -1,0 +1,58 @@
+/* Base */
+body { font-family: 'Poppins', Arial, sans-serif; margin: 0; padding: 20px; background: linear-gradient(135deg, #ff00ff, #8a2be2, #da70d6); }
+
+.main-header { background: #fff; display: flex; align-items: center; padding: 10px 10px 10px 0; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.orders-count { font-size: 1.1em; font-weight: 600; color: #555; margin-left: 10px; }
+
+.search-container { text-align: center; margin-bottom: 16px; }
+.search-container input { padding: 10px 12px; width: min(720px, 92vw); border-radius: 10px; border: none; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+
+.view-toggles { text-align: center; margin-bottom: 14px; }
+.view-btn { padding: 10px 16px; margin: 0 6px; border: none; border-radius: 24px; font-weight: 600; cursor: pointer; background-color: #e0e0e0; color: #555; }
+.view-btn.active, .view-btn:hover { background-color: #1e90ff; color: #fff; }
+
+.products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; max-width: 1400px; margin: 0 auto; }
+
+.product-card { background: linear-gradient(135deg, #ffffff, #e0f7ff); border-radius: 16px; padding: 18px; box-shadow: 0 8px 25px rgba(0,0,0,0.2); position: relative; overflow: hidden; cursor: pointer; border: 1px solid rgba(255,255,255,0.6); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+.product-card:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(0,0,0,0.25); }
+
+.card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; color: #333; }
+.company-name { font-weight: 700; }
+.order-number { font-weight: 600; color: #555; }
+
+.inner-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+.inner-card { background: #f1f9ff; border-radius: 12px; padding: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.inner-card h4 { margin: 0 0 4px 0; font-size: 0.9rem; color: #555; font-weight: 600; }
+.inner-card p { margin: 0; font-size: 1rem; color: #222; font-weight: 600; }
+
+.card-footer { text-align: center; margin-top: 10px; }
+.pending-btn { background-color: #dc3545; color: #fff; border: none; padding: 8px 16px; border-radius: 24px; font-weight: 700; cursor: pointer; }
+.pending-btn:hover { background-color: #28a745; }
+
+/* Order details page */
+.order-details-container { max-width: 720px; margin: 32px auto; background: #fff; border-radius: 15px; padding: 24px; box-shadow: 0 8px 25px rgba(0,0,0,0.25); }
+h1 { text-align: center; margin: 0 0 16px 0; color: #333; }
+.detail-row { margin: 10px 0; font-size: 1rem; color: #444; display: flex; align-items: center; gap: 8px; }
+.detail-label { font-weight: 700; margin-right: 10px; }
+.back-link { display: block; margin-top: 20px; text-align: center; font-weight: 700; color: #1e90ff; cursor: pointer; text-decoration: underline; background: transparent; border: none; font-size: 1rem; }
+.small-page-img { display: block; margin: 12px auto; width: 160px; height: auto; object-fit: contain; border-radius: 8px; border: 1px solid rgba(0,0,0,0.08); }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .products-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+}
+
+@media (max-width: 480px) {
+  body { padding: 12px; }
+  .products-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+  .product-card { padding: 14px; }
+}
+
+/* Dark theme */
+body.dark-theme { background: linear-gradient(135deg, #0f1724, #0b1220); color: #e6eef8; }
+body.dark-theme .main-header { background: rgba(10,16,26,0.75); color: #b9c6d6; }
+body.dark-theme .view-btn { background: rgba(255,255,255,0.06); color: #b9c6d6; }
+body.dark-theme .view-btn.active { background: #3aa0ff; color: #041126; }
+body.dark-theme .product-card { background: linear-gradient(135deg, #0f1724, #0b1a2b); color: #e6eef8; border-color: rgba(255,255,255,0.06); box-shadow: 0 12px 30px rgba(0,0,0,0.7); }
+body.dark-theme .inner-card { background: rgba(255,255,255,0.06); }
+body.dark-theme .order-details-container { background: #0b1220; color: #e6eef8; }
